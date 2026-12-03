@@ -1,6 +1,6 @@
 services:
   opencloud:
-    image: opencloudeu/opencloud:latest
+    image: opencloudeu/opencloud:4.0.10
     container_name: opencloud
     user: "1000:1000"
 
