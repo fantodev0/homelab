@@ -1,6 +1,6 @@
 services:
   paperless-gpt:
-    image: ghcr.io/icereed/paperless-gpt:latest
+    image: ghcr.io/icereed/paperless-gpt:v0.31.0
     container_name: paperless-gpt
     restart: unless-stopped
     ports:
