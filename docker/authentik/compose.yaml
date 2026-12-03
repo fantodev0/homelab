@@ -24,7 +24,7 @@ services:
         ipv4_address: 172.28.10.6
 
   server:
-    image: ghcr.io/goauthentik/server:2026.8.6
+    image: ghcr.io/goauthentik/server:2026.11.0
     container_name: server
     command: server
     depends_on:
@@ -51,7 +51,7 @@ services:
         ipv4_address: 172.28.10.4
 
   worker:
-    image: ghcr.io/goauthentik/server:2026.8.6
+    image: ghcr.io/goauthentik/server:2026.11.0
     command: worker
     depends_on:
       postgresql:

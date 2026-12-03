@@ -1,6 +1,6 @@
 services:
   paperless:
-    image: ghcr.io/paperless-ngx/paperless-ngx:latest
+    image: ghcr.io/paperless-ngx/paperless-ngx:3.5.1
     container_name: paperless
     restart: unless-stopped
     ports:
@@ -90,7 +90,7 @@ services:
       - services
 
   gotenberg:
-    image: docker.io/gotenberg/gotenberg:latest
+    image: docker.io/gotenberg/gotenberg:9.12.0
     container_name: gotenberg
     restart: unless-stopped
 
@@ -102,7 +102,7 @@ services:
       - services
 
   tika:
-    image: docker.io/apache/tika:latest
+    image: docker.io/apache/tika:4.2.0
     container_name: tika
     restart: unless-stopped
     networks:

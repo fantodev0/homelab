@@ -1,6 +1,6 @@
 services:
     netbird2:
-      image: netbirdio/netbird:latest
+      image: netbirdio/netbird:0.84.1
       container_name: netbird-client-02
       restart: always
       cap_add:
@@ -20,7 +20,7 @@ services:
 
 
     netbird:
-      image: netbirdio/netbird:latest
+      image: netbirdio/netbird:0.84.1
       container_name: netbird-client-01
       restart: unless-stopped
       cap_add:
