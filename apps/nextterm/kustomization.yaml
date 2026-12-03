@@ -11,5 +11,4 @@ resources:
 
 images:
   - name: nexterm/aio
-    newTag: latest
     digest: sha256:def6f6a50b48c842d3fbe796ff8e7ce6b8fa54e2d92116a62742859c64f47d7e

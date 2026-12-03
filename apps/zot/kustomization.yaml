@@ -13,5 +13,17 @@ configMapGenerator:
     files:
       - values.yaml
 
+patches:
+  - target:
+      group: helm.toolkit.fluxcd.io
+      version: v2
+      kind: HelmRelease
+      name: zot
+    patch: |-
+      - op: add
+        path: /spec/values/image
+        value:
+          tag: v2.1.23
+
 generatorOptions:
   disableNameSuffixHash: true

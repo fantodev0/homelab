@@ -9,5 +9,5 @@ resources:
 
 images:
   - name: corentinth/it-tools
-    newTag: latest
+    newTag: "2024.10.22-7ca5933"
     digest: sha256:8b8128748339583ca951af03dfe02a9a4d7363f61a216226fc28030731a5a61f

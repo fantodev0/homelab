@@ -8,3 +8,14 @@ resources:
   - httproute.yaml
   - secret.yaml
   - oidc-configmap.yaml
+
+patches:
+  - target:
+      group: helm.toolkit.fluxcd.io
+      version: v2
+      kind: HelmRelease
+      name: linkwarden
+    patch: |-
+      - op: replace
+        path: /spec/values/image/tag
+        value: v2.17.0

@@ -8,5 +8,5 @@ resources:
 
 images:
   - name: ghcr.io/bakito/adguardhome-sync
-    newTag: "v0.10.1"
-    digest: sha256:2dc30eedebf07bbb6d2fa8988734cebe41c70f6511829ff1c37b7bc6ab172615
+    newTag: "v0.10.2"
+    digest: sha256:825786a2ff8fa70cbcb54dff7d4b7e1d40295c94175035e961ce0fc6a71441ed
