@@ -35,6 +35,3 @@ networks:
 
 volumes:
   rustdesk-data:
-
-## comment for test
-## another comment added
