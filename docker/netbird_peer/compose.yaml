@@ -1,46 +1,44 @@
+#FantoCorp
 services:
-    netbird2:
-      image: netbirdio/netbird:0.84.1
-      container_name: netbird-client-02
-      restart: always
-      cap_add:
-        - NET_ADMIN
-        - SYS_ADMIN
-        - SYS_RESOURCE
-      environment:
-        - NB_SETUP_KEY
-        - NB_MANAGEMENT_URL
-        - NB_HOSTNAME=vps-peer-02
-      volumes:
-        - netbird-client:/var/lib/netbird
-      networks:
-        services:
-          ipv4_address: 172.28.10.7
+  netbird2:
+    image: netbirdio/netbird:0.84.1
+    container_name: netbird-client-02
+    restart: always
+    cap_add:
+      - NET_ADMIN
+      - SYS_ADMIN
+      - SYS_RESOURCE
+    environment:
+      - NB_SETUP_KEY
+      - NB_MANAGEMENT_URL
+      - NB_HOSTNAME=vps-peer-02
+    volumes:
+      - netbird-client:/var/lib/netbird
+    networks:
+      services:
+        ipv4_address: 172.28.10.7
 
-
-
-    netbird:
-      image: netbirdio/netbird:0.84.1
-      container_name: netbird-client-01
-      restart: unless-stopped
-      cap_add:
-        - NET_ADMIN
-        - SYS_ADMIN
-        - SYS_RESOURCE
-      environment:
-        - NB_SETUP_KEY=$NB_SETUP_KEY2
-        - NB_MANAGEMENT_URL
-        - NB_HOSTNAME=vps-peer
-      volumes:
-        - netbird-client2:/var/lib/netbird
-      networks:
-        services:
-          ipv4_address: 172.28.10.3
+  netbird:
+    image: netbirdio/netbird:0.84.1
+    container_name: netbird-client-01
+    restart: unless-stopped
+    cap_add:
+      - NET_ADMIN
+      - SYS_ADMIN
+      - SYS_RESOURCE
+    environment:
+      - NB_SETUP_KEY=$NB_SETUP_KEY2
+      - NB_MANAGEMENT_URL
+      - NB_HOSTNAME=vps-peer
+    volumes:
+      - netbird-client2:/var/lib/netbird
+    networks:
+      services:
+        ipv4_address: 172.28.10.3
 
 volumes:
   netbird-client:
   netbird-client2:
-
 
 networks:
   services:

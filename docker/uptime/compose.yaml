@@ -1,3 +1,4 @@
+#FantoCorp
 services:
   uptime-kuma:
     container_name: uptime-kuma
@@ -12,7 +13,7 @@ services:
 
 volumes:
   uptime-kuma:
-    
+
 networks:
   services:
     external: true

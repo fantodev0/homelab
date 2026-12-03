@@ -1,3 +1,4 @@
+#FantoCorp
 services:
   arcane:
     image: ghcr.io/getarcaneapp/manager:latest

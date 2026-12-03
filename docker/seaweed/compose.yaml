@@ -1,3 +1,4 @@
+#FantoCorp
 services:
   master:
     image: chrislusf/seaweedfs:4.56
