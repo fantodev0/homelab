@@ -1,0 +1,19 @@
+services:
+  uptime-kuma:
+    container_name: uptime-kuma
+    image: louislam/uptime-kuma:latest
+    restart: unless-stopped
+    volumes:
+      - uptime-kuma:/app/data
+      - /var/run/docker.sock:/var/run/docker.sock
+    networks:
+      services:
+        ipv4_address: 172.28.10.8
+
+volumes:
+  uptime-kuma:
+    
+networks:
+  services:
+    external: true
+    name: services
