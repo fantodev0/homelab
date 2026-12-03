@@ -76,7 +76,7 @@ services:
 
   radicale:
     container_name: radicale
-    image: opencloudeu/radicale:latest
+    image: opencloudeu/radicale:v3.9.2
     user: "1000:1000"
     environment:
       TAKE_FILE_OWNERSHIP: "false"
@@ -88,7 +88,7 @@ services:
       - services
 
   euro-office:
-    image: docker pull ghcr.io/euro-office/documentserver:v9.3.8
+    image: ghcr.io/euro-office/documentserver:v9.3.8
     container_name: euro-office
     ports:
       - "192.168.88.210:3007:80"
