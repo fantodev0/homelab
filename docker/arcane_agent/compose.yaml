@@ -1,0 +1,25 @@
+services:
+  arcane-agent:
+    image: ghcr.io/getarcaneapp/agent:latest
+    container_name: arcane-agent
+    restart: unless-stopped
+    environment:
+       - ARCANE_MANAGER_API_URL=${ARCANE_MANAGER_API_URL}
+       - ARCANE_AGENT=true
+       - ARCANE_AGENT_TRANSPORT=auto
+       - ARCANE_AGENT_TOKEN=${ARCANE_AGENT_TOKEN}
+    volumes:
+      - /var/run/docker.sock:/var/run/docker.sock
+      - arcane-data:/app/data
+      - /root/services:/app/data/projects
+    networks:
+      services:
+        ipv4_address: 172.28.10.9
+
+volumes:
+  arcane-data:
+
+networks:
+  services:
+    external: true
+    name: services
