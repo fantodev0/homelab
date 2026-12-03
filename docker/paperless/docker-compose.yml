@@ -1,6 +1,6 @@
 services:
   paperless:
-    image: ghcr.io/paperless-ngx/paperless-ngx:latest
+    image: ghcr.io/paperless-ngx/paperless-ngx:3.5.1
     container_name: paperless
     restart: unless-stopped
     ports:
@@ -90,7 +90,8 @@ services:
       - services
 
   gotenberg:
-    image: docker.io/gotenberg/gotenberg:latest
+    # Paperless-ngx currently documents Gotenberg 8; version 9 has breaking API changes.
+    image: docker.io/gotenberg/gotenberg:8.38.1
     container_name: gotenberg
     restart: unless-stopped
 
@@ -102,7 +103,7 @@ services:
       - services
 
   tika:
-    image: docker.io/apache/tika:latest
+    image: docker.io/apache/tika:3.3.1.0
     container_name: tika
     restart: unless-stopped
     networks:
@@ -110,7 +111,7 @@ services:
 
   redis:
     container_name: redis
-    image: docker.io/library/redis:8
+    image: docker.io/library/redis:8.12.0
     restart: unless-stopped
     volumes:
       - /mnt/dokploy/paperless/redis:/data

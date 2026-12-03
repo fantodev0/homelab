@@ -1,0 +1,37 @@
+services:
+  hbbs:
+    image: rustdesk/rustdesk-server:1.1.16
+    container_name: hbbs
+    command: hbbs
+    ports:
+      - "21115:21115/tcp"
+      - "21116:21116/tcp"
+      - "21116:21116/udp"
+      - "127.0.0.1:21118:21118/tcp"
+    volumes:
+      - rustdesk-data:/root
+    depends_on:
+      - hbbr
+    restart: unless-stopped
+    networks:
+      - services
+
+  hbbr:
+    image: rustdesk/rustdesk-server:1.1.16
+    container_name: hbbr
+    command: hbbr
+    ports:
+      - "21117:21117/tcp"
+      - "127.0.0.1:21119:21119/tcp"
+    volumes:
+      - rustdesk-data:/root
+    restart: unless-stopped
+    networks:
+      - services
+
+networks:
+  services:
+    external: true
+
+volumes:
+  rustdesk-data:

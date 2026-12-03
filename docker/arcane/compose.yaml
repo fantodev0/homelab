@@ -1,6 +1,6 @@
 services:
   arcane:
-    image: ghcr.io/getarcaneapp/manager:latest
+    image: ghcr.io/getarcaneapp/manager:v3.2.1
     container_name: arcane
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock
