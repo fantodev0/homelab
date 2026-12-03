@@ -1,0 +1,19 @@
+{
+  "identities": [
+    {
+      "name": "bucket_name",
+      "credentials": [
+        {
+          "accessKey": "user",
+          "secretKey": "2bb0b96f5163761d45ed636e5fa9f7ddd9ee571ebee164714106ebe28c5d369b"
+        }
+      ],
+      "actions": [
+        "Read:bucket_name",
+        "List:bucket_name",
+        "Tagging:bucket_name",
+        "Write:bucket_name"
+      ]
+    }
+  ]
+}
