@@ -1,0 +1,114 @@
+services:
+  master:
+    image: chrislusf/seaweedfs:${SEAWEEDFS_VERSION}
+    container_name: seaweed-master
+    command:
+      - master
+      - -ip=master
+      - -ip.bind=0.0.0.0
+      - -mdir=/data
+      - -port=9333
+    volumes:
+      - master_data:/data
+    restart: unless-stopped
+    networks:
+      services:
+        ipv4_address: 172.28.10.10
+
+  volume:
+    image: chrislusf/seaweedfs:${SEAWEEDFS_VERSION}
+    container_name: seaweed-volume
+    command:
+      - volume
+      - -mserver=master:9333
+      - -ip=volume
+      - -ip.bind=0.0.0.0
+      - -port=8080
+      - -dir=/data
+      - -max=0
+    volumes:
+      - volume_data:/data
+    depends_on:
+      - master
+    restart: unless-stopped
+    networks:
+      services:
+        ipv4_address: 172.28.10.11
+
+  filer:
+    image: chrislusf/seaweedfs:${SEAWEEDFS_VERSION}
+    container_name: seaweed-filer
+    command:
+      - filer
+      - -ip=filer
+      - -ip.bind=0.0.0.0
+      - -master=master:9333
+      - -port=8888
+      - -defaultStoreDir=/data
+    volumes:
+      - filer_data:/data
+    depends_on:
+      - master
+      - volume
+    restart: unless-stopped
+    networks:
+      services:
+        ipv4_address: 172.28.10.12
+
+  s3:
+    image: chrislusf/seaweedfs:${SEAWEEDFS_VERSION}
+    container_name: seaweed-s3
+    command:
+      - s3
+      - -filer=filer:8888
+      - -ip.bind=0.0.0.0
+      - -port=8333
+      - -config=/etc/seaweedfs/s3.json
+      - -externalUrl=${S3_EXTERNAL_URL}
+    volumes:
+      - ./s3.json:/etc/seaweedfs/s3.json:ro
+    depends_on:
+      - master
+      - volume
+      - filer
+    restart: unless-stopped
+    networks:
+      services:
+        ipv4_address: 172.28.10.13
+
+  admin:
+    image: chrislusf/seaweedfs:${SEAWEEDFS_VERSION}
+    container_name: seaweed-admin
+    command:
+      - admin
+      - -masters=master:9333
+      - -port=23646
+      - -adminUser=${ADMIN_USER}
+      - -adminPassword=${ADMIN_PASSWORD}
+      - -dataDir=/data
+    volumes:
+      - admin_data:/data
+    depends_on:
+      - master
+    restart: unless-stopped
+    networks:
+      services:
+        ipv4_address: 172.28.10.14
+
+volumes:
+  master_data:
+    name: seaweed_master_data
+
+  volume_data:
+    name: seaweed_volume_data
+
+  filer_data:
+    name: seaweed_filer_data
+
+  admin_data:
+    name: seaweed_admin_data
+
+networks:
+  services:
+    external: true
+    name: services
