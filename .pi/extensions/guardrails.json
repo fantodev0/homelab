@@ -3,7 +3,7 @@
   "policies": {
     "rules": [
       {
-        "id": "k8s-secrets",
+        "id": "k8s-decrypted-secrets",
         "description": "Kubernetes decrypted secret files only readable by local models",
         "patterns": [
           {

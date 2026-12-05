@@ -4,5 +4,17 @@
   "defaultModel": "qwen4",
   "enabledModels": [
     "llama-swap/*"
-  ]
+  ],
+  "planMode": {
+    "planning": {
+      "provider": "llama-swap",
+      "model": "qwen4",
+      "thinkingLevel": "max"
+    },
+    "implementation": {
+      "provider": "llama-swap",
+      "model": "qwen3.8",
+      "thinkingLevel": "max"
+    }
+  }
 }
