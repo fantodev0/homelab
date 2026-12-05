@@ -6,44 +6,51 @@ metadata:
     labels:
         app: wallos
 data:
-    TZ: ENC[AES256_GCM,data:qXlqN4Rjt3yuVRFbBA==,iv:qbOIEjCXjHbfyhPBcYpXMF9zKS6wAEMz4PWtabfN2Go=,tag:2xARxF2JAdeyuFuFaITIyg==,type:str]
-    PUID: ENC[AES256_GCM,data:mHM=,iv:FjbsC2lRoIXAL0aTjmXSHJ4GzHVgH7B/fRc+VjCJgsA=,tag:Qh3+N87d6Oc0vzeixNDsiw==,type:str]
-    PGID: ENC[AES256_GCM,data:dH4=,iv:bR6nAHrty0iN7ldCpoBJVtAOzI755R4tmtVUnF4FGKY=,tag:qOUxpPnomWxbEN6LLI7vOA==,type:str]
-    WALLOS_SERVER_URL: ENC[AES256_GCM,data:rHXHiV0a1souHZVBIevUNg2FEh/h4RkT,iv:IXF2kPcYNa+89TRudJK1JhaNleEvWWqXuMoPBacfSws=,tag:kFP2n0VZUhZRA8T+7a3siQ==,type:str]
-    #ENC[AES256_GCM,data:mierAmOeqb1DwG/aCyxYdrMJu93VX+Fnb4IiuW1zWzmstPDcjTzh4DrxWiSz4sGmJgF86xLYhtevGdbB834kSrTxZMp5,iv:h5r+8RYjvB3TP1cDSJsDhyKhu7P/H0EnQjaKortTltY=,tag:HuxVySz3iFwkgmSfjUddsA==,type:comment]
-    #ENC[AES256_GCM,data:+g2TVRyNlraQ8bMPpearo1Lc3LpCkQaq3Wto9kIoJRM7wdNLM0zgNvEoaOXYLTn+0f9Ls1k/MStzgeclMu4wWLv1,iv:gL+QdU8sL1kiVKamuLJH+t0qNoyv64imjYR0Yp4y6RE=,tag:HTL55fSw88ZwuLIg7L4yTA==,type:comment]
-    #ENC[AES256_GCM,data:awoiaCXfrPUVwAgl4i9Rs6agbpwO/Gn3pkzh2V4gJK669J5rkMVauaB8WV9kS3Ngnavl4bKhCRTMir+PveqoqZU=,iv:i93qq4ie61l4nhleDfDHxksBHycfTTZKW3ZR7vIaLcU=,tag:HB3HDmmF/zJM4EQ9AKFpww==,type:comment]
-    SSRF_ALLOWLIST: ENC[AES256_GCM,data:En1nou0CVfwhhgJeDL4dRudUgw/DYArAyGKyZpX0AAKuoivd5Y9jTWJ5/rjMB4zE,iv:Dl7+7Od59tjbCLOHF/n3KC1baKRGr4JR/zlFtJOj/fM=,tag:+lW/0ctc1bzcm1vSSnXDNg==,type:str]
-    #ENC[AES256_GCM,data:T5SZPXRxoAyuK58z7YqiTTMiIy7RRmwNFSgil5MniNe4+9TrnPfpbhJ3UP8iXMRBufPmoPKbZAffmFkAZgJRrM0v,iv:rKDj0al7U3mn/oiPfNC9OM/MZwo/a4TDH23FCF5ASEE=,tag:heXxVuPp4oSXYCfmtTMqVA==,type:comment]
-    #ENC[AES256_GCM,data:5ptLZon6vHkFwnuSXjrmAuO8qG5Nqjm4/d2SWiLZFY8mQXeihI2Gyxc2JAFHp3fcRGVHL+s9394rOG3s+uJKGjnv5DJDJKkZjA==,iv:qNp+IJtvQKeZ2sM8S1EtOEEvz0hnn4qEpglImdYYNis=,tag:i8TIODPoZ/j1uLPc4hsQhw==,type:comment]
-    WALLOS_GOTIFY_SERVER: ENC[AES256_GCM,data:si+JveKZsUv+IZ7IohUa/plJMEFkSpe/h1oBQVfkARn6Sxtqc6A=,iv:MlLfJIb26+YWkNM0IhYHweP6JJ837ouqeSaiM9WSu0E=,tag:gHMXeLD0NZA9k38BmWOEyg==,type:str]
-    #ENC[AES256_GCM,data:qV+tcwneXPSnz2SdvGfUvMBSkDAS0RyI42D9M1H8sYSKrPJXJyAMjZzlSq3LbyzF2RI3r7o+V2wFWxMQG7nEXDwjFNxe,iv:b0cxUaUa6NmOQWPZVwENGJ+6teLFp6ZophRQSt8lL7I=,tag:gUKtaRu3+hVz5I59tZ4eZw==,type:comment]
-    #ENC[AES256_GCM,data:SylE2o9b4Vek4gfT9hgG/76MYhzaDG5dRUK5Mp50yNUS6+DCCii/qi3NTi3EmpYQLa56FHIhtJwYY/8v8InrMngANLjSPKl7SmKr,iv:cIzYKpOEpJMNpoYU/+8bTZjOosIHp5ODhvnxtgBp80A=,tag:h2JwNB/09ckWqGjan8uUGw==,type:comment]
-    OIDC_ENABLED: ENC[AES256_GCM,data:WY7sUA==,iv:fXrtDnoro3QTDu1V/9544i78dNCnAKoxnL8/hgd6H3o=,tag:5YPUMZAc0HX7h2eEf69Klg==,type:str]
-    OIDC_PROVIDER_NAME: ENC[AES256_GCM,data:iVSPHkTyPtkH,iv:/aXyG2OAOjzje/8wLP2o2QeCp0F9r7plsPUmWmZbuQs=,tag:/kFhIhZ+nzCccOp6pqknIw==,type:str]
-    OIDC_ISSUER: ENC[AES256_GCM,data:+CWsJIVxM/B4BcWkAbcfXQ/c4jN56s4qZd4Pye8jFtX5/p2kE+uiWsw1s5WpXSh6ipxenpU8Mg==,iv:PdpG389CuubYMRjYbiHXD6TBldIUdZU+zdf5ckNUozo=,tag:T1muff1EG5cYoNukRxOzEQ==,type:str]
-    #ENC[AES256_GCM,data:hE51WmGXsn7nGBIXocwK8JIf4RX3yOOy27iftKBfaT+aSIlouvgUrzYzqJywA/DdMk1HYxIUkUWFNEJ6cBZ5WixWPd06VsE=,iv:BW8KVmBdo4NL7SuzrKkRlUXyNSOJ0DSR8+fR/vsNlaA=,tag:arFIRdH2xSGC1CWhv6olfQ==,type:comment]
-    #ENC[AES256_GCM,data:lld49gADtFFSbMySPQowwf8WeWZ11cG4m7LW16VUF9VBiQizuJw70SpZ4PhINXDUdQ2x3pxNa4A5VcDKr1STVEhqcT96a26xlatU,iv:Zt7pKd/W5YzoPMGXzah1JrRGhuI6uMsOrTX7S07knO4=,tag:u9rzSetcnV95wqVBNAgnpQ==,type:comment]
-    OIDC_REDIRECT_URL: ENC[AES256_GCM,data:eDSiNxvo6bBM12oOqEAf07+Hao0bl6VzsuP/T5PMBcATjg==,iv:IJdCJWtEzBVrAGrn+WhZBq7yzHkJjpIT/1d9bDMu6E8=,tag:db9lb9n4EGB+ksb0lkaHLg==,type:str]
-    OIDC_SCOPES: ENC[AES256_GCM,data:mk/KDEkr0j2XBLJ7UPHLjKPhjMU=,iv:iLQBx0pjA1JWZwaA6uxTq0kDImTFa02CQXqC2bZ5yWo=,tag:46fUOvHjGVwShwwN6WbreA==,type:str]
-    OIDC_USER_IDENTIFIER: ENC[AES256_GCM,data:9jt8,iv:9F3RpcVXnOcnZCiABrJlaZwvkkkoDvNkCvPsr6WWGQg=,tag:rPqXKlWg62Uvagbte4YrkA==,type:str]
-    #ENC[AES256_GCM,data:doOWjchOy0E7l8+sN/xcAes/lG1nEjvGiFCmo3Dn/yhMwjUKiZSTBYAuBfxyvCoD5h0ZQv2Skjyo6GXbqjJ9Mnc1+Mg+MQ==,iv:czSecp/Non+7AFe/DG74lXssbsnv2BFvxW4c5L3qGD0=,tag:jhs9A4DyKygclubAVmTsdw==,type:comment]
-    #ENC[AES256_GCM,data:6RU7ypej+v1t45g0ornKPk2pBkkwI0m6JEkHWxBK1N94fz8VuQsUYB1YXJs/7F0PQfDt9nQ6SnalK53R32X0pGobFw==,iv:CQbh3KMbIbT1pAgRxzrIhTNevARZxgxT4gdQJan4Cck=,tag:zA1dkbENdfx7CoCmqd2JDw==,type:comment]
-    OIDC_AUTO_CREATE_USER: ENC[AES256_GCM,data:yjX3Aw==,iv:JNP9QlypGEtZ1obfC6x2qIZjITIaR5i6nsJONwowb/M=,tag:CJAkVtpDR0gPxEl0LlLe7Q==,type:str]
-    #ENC[AES256_GCM,data:j60O7f4vE/pMBhj/9HAxMCE9e0FLW5iNUdm94xrsE8XVQVwXugN1kf5hTStgNDV4YKTq7AAsvIrrVCQ4ugjzvuWay4oGl1wmUg==,iv:gQ2LqeqJopcNIrRZt2uCcQfGmA0Ni+QpodFfE/veizw=,tag:dCMZcZ8AuzdlkjMJPO8A5g==,type:comment]
-    #ENC[AES256_GCM,data:kqstg0wJy0JkkrVujnC4HdUFIEw5N9LukDgVpBTk81TZm8MLw4Tq6w8XKe5DEobP31suWbXN6VxnYuJFtkbXmgpEbV6THzE=,iv:gV0Ae5w5mDVcrw6DiuqdxP0wr2vTssdWJvJna3Ee68A=,tag:P1PS9QH6HzydXcHHqgSktA==,type:comment]
+    TZ: ENC[AES256_GCM,data:kSWJfKkwn9j6CeWM+Q==,iv:sIofJvsk+wKubiGsBeOh1NJA23gxysRe4VQrVTrIEjs=,tag:mBAxDYIZhgk1p8tHYvipDA==,type:str]
+    PUID: ENC[AES256_GCM,data:HGk=,iv:cfxshyU7q0OcEbDZiCyHenxba3LVGy426ZKg5O4f3NA=,tag:VUeXQRjEGSAdkT0yc2WibQ==,type:str]
+    PGID: ENC[AES256_GCM,data:UCs=,iv:plBoqh5lzsMarbzJgXkm1OoYHaARtNG+R9e/7sUekDM=,tag:WqdLLI20lDXGFKIJQQeqHg==,type:str]
+    WALLOS_SERVER_URL: ENC[AES256_GCM,data:+pJwU7rVy+X6wc+74nA5OBF9kh5USnWC,iv:5odtez3wL+ShPFp5sto2A9Fa87fjvJMMeb2F+umxSo4=,tag://CJYXQjqdB/mNd4ABXsfg==,type:str]
+    #ENC[AES256_GCM,data:vf2KCL09+53tSweQ+xpDHYKhSBcx9yOyhlfo4oQLp53wx5tEVMtJbkUg8QevIFyUNfbcntjpUw/rJKstZ1HPzYeYLf34,iv:jhi4oc+OJzMTHtJDYf91DZ43M7T0SUjPSjxQSPC+KfA=,tag:S/qj7tYwrRwko0R7juXPcQ==,type:comment]
+    #ENC[AES256_GCM,data:hNWXLways31DI9pyJXPGTDdKXJ7jeZDU7Y0vVh2F/DFYWBaBod93/OTqG4hh9jnpsTmQQIy3UKWKpAVzM50jO7eY,iv:UjyXRwhPH6Cttxwz5oDY8jFpSXO9TeyCrgXy243Od0o=,tag:/Fb+3AidIbi7kc6rxe+pkg==,type:comment]
+    #ENC[AES256_GCM,data:b7nM3IMD0+bjwcsEgV04MjOW2jKx32rsvHgu8TAHDgxOGnBG8alzstrQrqLwDwFS4cnbE7BGzoQa/WAogccb9As=,iv:rGBrCBFfnIOzdHjM+l+Ojk3Lns69PnidyxRGiyBEudc=,tag:ZHwprA5r5xkmOafY3EZX7g==,type:comment]
+    SSRF_ALLOWLIST: ENC[AES256_GCM,data:xYjDrEjsNI9eaUymK5A8FylqdQ93obJ6R6jYe0zZmOvr1onYZm2mPonBebq583+5,iv:oogaS1u5B1iSpnVL83nTPpGb6syK4pIXZogLfOi2hWs=,tag:VTkZsapHucIcwT6KIZXb2w==,type:str]
+    #ENC[AES256_GCM,data:/Ni3WvYMr+lzXpveeOoQrLu85WXdL582MYjRW7jSp9qSfzqTBCXiqc6oTBr3DJc7j1q0Ose5nTzBFgs/82V898qJ,iv:g1eQZYIEq4o0lCO3lZfy5vgAbztiYshCD+ia+DmXyDk=,tag:bMH8nvnd55c9pTiX20aQ+g==,type:comment]
+    #ENC[AES256_GCM,data:y4J80CLMgc22vKjdgQLMuRzIVRNfAk6Rm6dkNty3VnRYPIz1muJ/xFOP0BevkR6DbeCsbTCzCWoQOpbZOCF2lKhE5AiB16xlOQ==,iv:rUgCV5aJVwdpKnaXeYucLdlC6O0Z7iSwKVAePR6dBPY=,tag:Wi9dUi4yqhBPXHXN+iTqQw==,type:comment]
+    WALLOS_GOTIFY_SERVER: ENC[AES256_GCM,data:FGo+rKb9ZapFGd0GZeMiPBw/YoR7gblX40cK5YEAjb9lbhZMBYU=,iv:PQQ2wACgGJ8FHoczywn7m/5Atv0QsI73lrGp+4jYssM=,tag:Ycv77Q6Hv/nRL0BoWa77bw==,type:str]
+    #ENC[AES256_GCM,data:3ehlLcAb45gCpK+3gxU/QdL5qn3IjlsgWlY9gmhmpC7tX9gjHVpnJJdOeeC1aectPjdDmMhEaLr0iVPxQjNvEr29GKyU,iv:WGQOB9H6YnVBZB2EM4rW8e52if9gtUsD3LNcrt8K87M=,tag:JS38Am2ock8zoY1mTU1MKA==,type:comment]
+    #ENC[AES256_GCM,data:eiIOFQtSsy/SPKv2PZnaaaSLKp93kjgMo7R9bHEkAXTdzFhP3GKXOjQF5q0dDDqmK/qXmqUBCTSgN6i1TviJ9Gy0Kz1kDB3R7whg,iv:diFitMnuuuBkVvApbrYuVbfLe9+0vcYtPIJTe4ArzWo=,tag:3BxRBj38s6tmincIJR5kvg==,type:comment]
+    OIDC_ENABLED: ENC[AES256_GCM,data:eF+HfQ==,iv:3pNvAcWLmVL0bfpWt+ol0ur8+GspU0r5rKGPshBxi28=,tag:C2e0zBrtO2y8anAMcQEjtw==,type:str]
+    OIDC_PROVIDER_NAME: ENC[AES256_GCM,data:KOD/xJpzzob1,iv:8h+ibcjBDmy2dy4TSJtkR9Ur7e0NP6+kY58jSVzMAU4=,tag:8l20gE1W2/QSNrWXdImXjw==,type:str]
+    OIDC_ISSUER: ENC[AES256_GCM,data:7De8ESLnToGODESAOxGBrWl5s91A6FYaO+gjmbCvPNf41gxrznVrVTCwDBT6UGCZJDomrlQXdw==,iv:qZgaq+7NevjTCRtd3hokHFBTh4qt6Uxlwb5xbzUYRwA=,tag:CtuqDFZbY7t+/HrzT1AhEw==,type:str]
+    #ENC[AES256_GCM,data:/l9RSEVrPGkqhp1QlfxzJc2VsVXGDuDTq6+Kas4iUmL6zHMZTC9MlpN1Xwr7boRANZ7KbWVyWBjBfCU4qiONcgHOtnKn7JI=,iv:vKc9LS20HuWUMzi6a5KWNguralzQC++tWur6rSzZUr0=,tag:ozneZGiqYXaejSWinmfpOw==,type:comment]
+    #ENC[AES256_GCM,data:srs/dw3FEQ5tRF5CEYeA3OCNNXEvLiiG6mlgx0KSQ3YSSe7hmJp6GbHkGXrlejuSaTu1GD5aaoLvNmaer+IwbnNCU9GpLEyH2DL/,iv:U63p5wGDw1wxJEtLDuqPbli+6WUjJNObVsILOxvcHOs=,tag:Y+qTDQeiqKc0E8QC91N3sw==,type:comment]
+    OIDC_REDIRECT_URL: ENC[AES256_GCM,data:VxENkrc5++9nlG/wGBR1ie1q0HX+v3VD+OikE+WO1klNvQ==,iv:2N4e4MAIMl0Nzx9Tx/j6jpDz7j3NwNdIUWtIXhG9P+Y=,tag:GzhNPHyAbF5pTW8WEblERQ==,type:str]
+    OIDC_SCOPES: ENC[AES256_GCM,data:iWiFMQwKBh8LK6iRNloQlfDAwIU=,iv:d8NcNJFlr+AllzJvwUbI2p41BoD9JfJa4jmNy3+Bn/k=,tag:7S7TfJQUcvcnmmIL3Wqhvw==,type:str]
+    OIDC_USER_IDENTIFIER: ENC[AES256_GCM,data:3FNC,iv:ww8zbH63q63CR7xm3CqNOdgfRktDD8j1m/jFtYdxah8=,tag:ZNsiRoslpWr6md4NadeIJQ==,type:str]
+    #ENC[AES256_GCM,data:LE5HIpD8bJHREa70bZpZEKw7wsA9S/KextwJW1iCDE7OFKZLNDMYuct/qox9oLZrEVcEVJg3y4F+f63ZBLjEnjc9Z/I=,iv:C49wVrAFmVoVbAqSL+pJf02PNkeTh48OQcy8UJ/qprg=,tag:fEih30cCsovGz+cX0bxcUg==,type:comment]
+    #ENC[AES256_GCM,data:6SG0KwtdJznNu/KLinZ105n7Q7nhFA9sYZNpaKxzr9/x3wc92vDc9uy14+wiyXbHBV4hsguI76d967rT109/zhtTxXTrGMGQ,iv:82oVFrqXg3DMJD6zF/U+2UFur5y9lnH2k5EjiF5Ypbg=,tag:yfkNnrpCyY7hLfyDksN4TA==,type:comment]
+    #ENC[AES256_GCM,data:7AT+15NJzI3XdxQVnkfC7sPkVR+omtCaFQO5keWeYl9z2pnuXts=,iv:Ha5EvoIyi+856/6sxUM2UW52aypJS9zHhzagn5KV1bY=,tag:kLBNmQJJUTfc7X+/r6aaUQ==,type:comment]
+    OIDC_AUTO_CREATE_USER: ENC[AES256_GCM,data:zuGjYg==,iv:FGhdnrtxOKoLabpX6a0wi/vt6RCRsLLXdllATkHlwEk=,tag:6We+EyBIiTuk+HThO8jLXQ==,type:str]
+    #ENC[AES256_GCM,data:hXZChYlVy25u/I/Ua3vjYhBHip4b60GmtUtphbNwMTJuXwcqy48Pq8IbqDgr5A6y/vFhBeK2D37k6hn1bIVySyfVkRfH2mE=,iv:m7CCiKqM5fRNOcHLLTAchJJax+6BlhdibHE7qcaVdAk=,tag:qj5mHScCv8c6Tlf40leFgQ==,type:comment]
+    #ENC[AES256_GCM,data:IVAgE2OM/nx2i+3iBDf9ZPoIzNaOR69osjIAcfTGOclo0m1wuj6mtzXX4HpfEEFmHhb0txn/i/lpCZHWyK0HazOX9xb1p/rLBA==,iv:t5XSrnpdLtoIgm8YUPhzYLyLc0W/cWP4jDfYQdH3uMY=,tag:WT4FrhwzhAzbXukeoHzx+Q==,type:comment]
+    #ENC[AES256_GCM,data:JOAdtJWVXpeGAKwp4D01S/U0VVQ3dgJgn7Ja8xT3XPV8qcuryS8R87XPjsB9T+28xdiMIixVPe4/tf9wVxBttDh9wd4xqo+hsg==,iv:gZMKc28uWNliME6vSk/dEIuZjAJydY9gdTECSOUpwMY=,tag:Nl2Srh0echADGt5HEtpDtA==,type:comment]
+    #ENC[AES256_GCM,data:z1hySLrNfkR6l3Is6R3ZwkcOAtb/BjS7p5DFg4i5NBNMZToYgBHBe88Dt2ndgSZikXfHalDPhPZ+8+3Vvw5yIk/o/ZfmzNzB,iv:4qB0EPc2aSP0hU/oyXiNFLJJJY80NeiwnnEtHzYdmN4=,tag:pcI9vPG+t/ED6tzNONKjHQ==,type:comment]
+    #ENC[AES256_GCM,data:a38am3J1vIYb1JPZ7fwnVS/42JcJSLY=,iv:RnedNb3Zr6J/Z7ne1YFV8Z6Cspa8A1GxIJBNIGEW9O8=,tag:KpRHnLCwM40yriA50tawiw==,type:comment]
+    OIDC_REQUIRE_EMAIL_VERIFIED: ENC[AES256_GCM,data:a+3w3kg=,iv:4ygc+A61+5egpx7zD8n9duWhMSnzN1uhpLTXseM7PnQ=,tag:MfIRt6ASWFpTQwhKGKCuCQ==,type:str]
+    #ENC[AES256_GCM,data:AROEz0Mjs/dkURy6cK2JzfEyhI9QFuuSmWIzDb1odjF14bnRKQITbxXJFEiaoNaReesPjFhBb6Wl8yL+wYwj39FlcjIGT2UUng==,iv:/+8GFeZVZlwlzPTAMATq8xQM2laNAPFIypt1vG4DqVk=,tag:25s8J0UFh58zwVCmwRB0Qg==,type:comment]
+    #ENC[AES256_GCM,data:nNwPuTfEKt6seq1s/GfU2/qhAcuPXvac9QpQOi8xkYjtUvRzuxV/XO3KIsaCyD9D+1Cbd6LtHHuJ2jc3BBuhZvhNU+eYAtc=,iv:cs3/+15fg9NYQBNNFdDtiq6k84HVM48V//vnZ4RkAl0=,tag:GfKei+/WI9icepxxBonq0Q==,type:comment]
 sops:
     age:
         - enc: |
             -----BEGIN AGE ENCRYPTED FILE-----
-            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBwNUE0UER4cGoyeHNYVkph
-            M3pZSDFsK016Qjd0aXlDYmhFTmx5YzlEM2lvClpUOHJQNWcrRTBySlpiOEpQSVpo
-            QktDd1V1b3cvaENBZS9jTmtXVk5oM1EKLS0tIDVmV1ZocVBlLzV3OGhMWXFJRlFr
-            OUVHOG1lMDMvZCsyMWxKcW1wWk5wTFUKl2JP5KxeOFfyy0OsSY5kDHW4yI0u6ytZ
-            OykkjGI1aS4O2d3DU1xz3FqGR5420FUzzvCDVGzjI7ZxRQRMRs/8Tw==
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBROFhpT3Fkbi9pMHJRQ1lX
+            b29NajNXMjE1N2hCdWxHUENjRmord0Y5WUcwClkxTDhiRWVjTTlFSjRvVlFNL3ha
+            UWNJUDVHYjVrQXZPOTFJVHpJektjNDQKLS0tIE9ZcURxZmpHVlI1dmRRUXNBRWox
+            OEUwdmNXdHdkdjFRd3RVZkdINlRtUlkKszb6nwuQ0WW/t99tSrHl7uRW6IMAjNcT
+            hL64VHfiECIZx9rRnyveHSOu6aOjVUSk+qw2ghLDP0KpDoTPyzDtlg==
             -----END AGE ENCRYPTED FILE-----
           recipient: age149cx2m4rwfw6argx9fam62vjtcjgeuepd78ej8f0mcpatdgxdqfslqu454
     encrypted_regex: ^(data|stringData)$
-    lastmodified: "2026-12-05T15:03:39Z"
-    mac: ENC[AES256_GCM,data:j3tZxXAouz9Vbe9tR8TbFm/m1F+o7Z8csOqtIrnZtcC2SdTtai6umydHAF15r/JgDg6l+6mHZ7qraJ1CN0WygilnwYt+uzpPs+VmF1KR3bhJg4jAVAnVYZbaTV+YPM6l3gqgrOY3vy+MFibozZDQ+jMUAWmhKvI5WNDiHWnDcmk=,iv:DDqIOxyh46o4Awph6/owjU8F5Qkp0X9XBbbdzGa+Ca0=,tag:llKK41SH4j8RQCk+ocZRBA==,type:str]
+    lastmodified: "2026-12-05T15:48:01Z"
+    mac: ENC[AES256_GCM,data:p1vaZb5BDynbZ1jXXrcTXKDrCD+Zwe/9LIclpMNwVYZGyBdNEvWF2P/QTLwVY0fy1JdAh+G0Wo2bzySL1YrnH+c+piyMX2ynsH4mqhR4j3yTQD3ysJcMXCcdc6xb1GBF0XXg8gjcQRxEz0hSPYFOhyLpP3h3xrIS0GKX3xWi54U=,iv:jKAnJiVIaGoFG7Q2L6asJ2/HnT1Y2rbzfWAml/u2WjY=,tag:9d30cXoTHnL0ctjzhJuCpw==,type:str]
     version: 3.13.3
