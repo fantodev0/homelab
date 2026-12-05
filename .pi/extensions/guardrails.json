@@ -1,0 +1,22 @@
+{
+  "$schema": "https://unpkg.com/@aliou/pi-guardrails@0.24.1/schema.json",
+  "policies": {
+    "rules": [
+      {
+        "id": "k8s-secrets",
+        "description": "Kubernetes decrypted secret files only readable by local models",
+        "patterns": [
+          {
+            "pattern": "*.dec.yaml"
+          },
+          {
+            "pattern": "*.dec.yml"
+          }
+        ],
+        "protection": "none",
+        "onlyIfExists": true
+      }
+    ]
+  },
+  "version": "0.16.2"
+}
