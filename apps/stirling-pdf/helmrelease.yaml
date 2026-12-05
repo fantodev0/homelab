@@ -65,6 +65,34 @@ spec:
           secretKeyRef:
             name: stirling-pdf-secrets
             key: oauth2-client-secret
+      - name: SECURITY_OAUTH2_REDIRECTBASEURL
+        value: https://pdf.fanto.dev
+
+      - name: MAIL_ENABLED
+        value: "true"
+      - name: MAIL_HOST
+        value: smtp-relay.brevo.com
+      - name: MAIL_PORT
+        value: "587"
+      - name: MAIL_USERNAME
+        valueFrom:
+          secretKeyRef:
+            name: stirling-pdf-secrets
+            key: smtp-username
+      - name: MAIL_PASSWORD
+        valueFrom:
+          secretKeyRef:
+            name: stirling-pdf-secrets
+            key: smtp-password
+      - name: MAIL_FROM
+        value: pdf@fanto.dev
+      - name: MAIL_STARTTLESENABLE
+        value: "true"
+      - name: MAIL_STARTTLSREQUIRED
+        value: "false"
+
+      - name: AIENGINE_ENABLED
+        value: "false"
 
     persistence:
       enabled: true
