@@ -1,0 +1,41 @@
+apiVersion: gateway.networking.k8s.io/v1
+kind: HTTPRoute
+metadata:
+    name: gotify-route
+    namespace: gotify
+spec:
+    parentRefs:
+        - name: gatewayapi
+          namespace: traefik
+          sectionName: https
+    hostnames:
+        - ENC[AES256_GCM,data:JCOq/TMHvdPjd7k+J5aFyA==,iv:MVwJBHUVFukeCDMNomAUg3PbZppliRgzbguX7Unfgak=,tag:LTrZrvl98YXSqDU2jkjY2g==,type:str]
+    rules:
+        - matches:
+            - path:
+                type: PathPrefix
+                value: /
+          filters:
+            - type: ExtensionRef
+              extensionRef:
+                group: traefik.io
+                kind: Middleware
+                name: default-headers
+          backendRefs:
+            - name: gotify
+              port: 80
+sops:
+    age:
+        - enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBzOFpCbm14ZWdtamlqRW90
+            eEZkMk9lYXpDN2J3VUJ3TTF4bnAySlVWNURBCmxZeVdwd0p4VkM3cHM1L09GUXRo
+            TGR4UVkwY2RqSG9Pbmlld09McmlWT2sKLS0tIC9yNHlhWWVkRkRZOGh6cnpmcGRB
+            ZnBlUlg0dkNkcEgvQWwwMzZkNnpvSkUKZepYx0TUU32b6JVMV0mbLKcWHwscT3xV
+            fx+S33H9n+n1swqCE6uKKYEY+Dz9yFlfYFvgMIQ6ESCPDZufqviyww==
+            -----END AGE ENCRYPTED FILE-----
+          recipient: age149cx2m4rwfw6argx9fam62vjtcjgeuepd78ej8f0mcpatdgxdqfslqu454
+    encrypted_regex: ^(hostnames)$
+    lastmodified: "2026-12-05T12:54:35Z"
+    mac: ENC[AES256_GCM,data:EvnZt/VusJ/+Zg1veg0wmAjWBaSmRZeLtLCEQLcajatVbv3DVFo+mv6Vh4LErxabqxiXXZIoH2SJ/g7KcdCGrAWayhpn5X3Kvx6ZnN/DJsYtBYWnoisrskhOZlLfpjcXgO2yVzdeieDAXVvoxpz/CkkPADQ8AfCx6FABA5SRQjE=,iv:4ajd6ArR4FvJp1qgtJ2sa+KTrYf8Zg6blOZLMBbLoyo=,tag:+CoM/AtfrC18WTu5MLmhlA==,type:str]
+    version: 3.13.3

@@ -1,0 +1,36 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+    name: gotify-config
+    namespace: gotify
+data:
+    GOTIFY_SERVER_PORT: ENC[AES256_GCM,data:/us=,iv:ZjZsYjln7Pd1bAHs/hdXp1pZePlfyBBntDMy4Ad612g=,tag:pzIDC2JMrg1BtTMuEGM/+g==,type:str]
+    GOTIFY_SERVER_SECURECOOKIE: ENC[AES256_GCM,data:+rC9fg==,iv:KrqeJKIlDcsmV7Yf3/jSo5hlOqve3VSgiJuAA/npicA=,tag:DfhNqXO51tR2gYrs7cthnQ==,type:str]
+    GOTIFY_REGISTRATION: ENC[AES256_GCM,data:ykp2Uh0=,iv:Q2A8GZ2ZXpQ0JYIdVIUh6n+6e4EiX77LspW6KHb44z4=,tag:NA4o2c9M3eGOU38K57cRdQ==,type:str]
+    GOTIFY_LOCALAUTH_ENABLED: ENC[AES256_GCM,data:aJbDpcY=,iv:0H8z+vS6m7eGlOKGl4+GgFIZBAN5wFsa2AkgeSdrvJI=,tag:sRfwkNj3QV/O+X1gssqRWA==,type:str]
+    GOTIFY_OIDC_ENABLED: ENC[AES256_GCM,data:RdyrCA==,iv:dqXkq6TkWcOgbxTxByoYz6bl5fq56olhZo688cIe37E=,tag:evlOyEryaTixWvyTNDOGNQ==,type:str]
+    GOTIFY_OIDC_ISSUER: ENC[AES256_GCM,data:9jRTZy8pbku4RXJPOqVxAyds26rbVWGcBGmAumZoT3WRoj8Cqm0Tv9R/np9/KLbwytIpVqKurw==,iv:9xfJ39s7Iu0rEdu8JAyOzzeJUud8r70vbaD765iX5LA=,tag:Y5Cpbh9k4KgCpnZ3dKNaCg==,type:str]
+    GOTIFY_OIDC_CLIENTID: ENC[AES256_GCM,data:4njz7EdoeqgCplaftd1OOqC2nc2/JLUTSeIT5CAchv/T9tH6PRabCA==,iv:Kk4v+UKRQRKsAoI7WvBOliTelY7juhtiVUfc7pkyk/o=,tag:59x4IJPiQ24CTVam2gEfgQ==,type:str]
+    GOTIFY_OIDC_REDIRECTURL: ENC[AES256_GCM,data:vuFORRNdF6Ye0Qwsudt3iz45Jc0rmY5d/p4PPXxWCG1b2FIllDETFncbWQ==,iv:AyKiGHZDCFFmV70FziGrE0o+2dNh+mhXw/N7/e7aX5g=,tag:W8YsZ44u8zzaaEGKmB7Y9g==,type:str]
+    GOTIFY_OIDC_AUTOREGISTER: ENC[AES256_GCM,data:a8IrIA==,iv:J3A6KPmRGinU8n7I4KGoQ1nmNyKDyUKUxdBPxNuSAXU=,tag:PD1VXpFGZ8snb7fyAw2ilA==,type:str]
+    GOTIFY_OIDC_LINK_BY_USERNAME: ENC[AES256_GCM,data:gUGUK80=,iv:C/m2w6ClVdhbuYwTRw3QIocy1mE+BU0PirgFSV+pjV4=,tag:vfEKJoPd30wqObnplqyyUA==,type:str]
+    GOTIFY_OIDC_SCOPES: ENC[AES256_GCM,data:1esHkk37F6dQ2INXLDKuH54Mw8s=,iv:xWMV/jJWVOse8Ov7brH0/5muc2Z9x7HatAocNaomhJw=,tag:cBi6nmM0m6IqAyvUPZyZgg==,type:str]
+    GOTIFY_OIDC_USERNAMECLAIM: ENC[AES256_GCM,data:GLA7sDMXqszFlnvrYOuhYvcf,iv:VrnEgzIdVwtbIKZs0/MGfNjAcIn1kOWRkh0jxxPlivA=,tag:0bY+bV1OgoSvSPgrRrbLnw==,type:str]
+    GOTIFY_OIDC_PROMPT: ENC[AES256_GCM,data:p9qUZ3Q=,iv:IvKH9tVsX2ueoA89V+7gQPGXuXKYcnVuAjZa8SHIWHw=,tag:n7Dt1VYYpfkUWJo+4r2yJg==,type:str]
+    GOTIFY_OIDC_IDP_NAME: ENC[AES256_GCM,data:GROEjurhOmUS,iv:agxlaaWByQHLpoAbTTJ1Ml7abkArBgOubQFJNJu1pTw=,tag:+SCDACPNVQBVHOgG3St8zQ==,type:str]
+    GOTIFY_OIDC_AUTO_REDIRECT: ENC[AES256_GCM,data:oqBlg8o=,iv:XXT+sMCVWmOb8xY9ElAJOSCe9IHEhV+h+F7O+XyyKAM=,tag:vfC04zZw8wPBnB9J9iPNZQ==,type:str]
+sops:
+    age:
+        - enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSAveFhLUXBvWEtQZW9UYUsw
+            SFFRN3pGUXhxVkJOQVRjTXl3NXlrb1dDckMwCmlNVzZyL1ZPajJIVEozVlBaTEl6
+            SyswSGh1bC9zbU5DSU03ZkM3MzBORmsKLS0tIFhWT2ZtOVdPQ3IzS0JhQ2xNczRW
+            RytDTUFHZ1F2QVFhT1RXZVRTZFpFcU0KxXzH58XMRc57cibWNG/2VrVIUYqpR/tB
+            HZTAHA3nvEa5giQvNE2mNZDnHLig1KPn3vfA+TxrP6qQRe0Q9uE+GA==
+            -----END AGE ENCRYPTED FILE-----
+          recipient: age149cx2m4rwfw6argx9fam62vjtcjgeuepd78ej8f0mcpatdgxdqfslqu454
+    encrypted_regex: ^(data|stringData)$
+    lastmodified: "2026-12-05T12:54:35Z"
+    mac: ENC[AES256_GCM,data:uWux/Ml489dmKiOy8tGk/mGF4SUFJ3laYQ6Jn7RZXoeG8JrEEUyORExbgO8ZnNB9cxgdzGQ7iipdMF+KJKWaIM8jKkb0AKK/n352lrWIcxla3z+g34+ZlbnA5+7io2e0Jzyp/VpFeTHc92tTuLYTWg+2kNHGBBJ7z0fcLeN77rs=,iv:VlMKFwW2i3uJVRhsJZkDgKYUcx/9XS4GlL89t1LZ2/w=,tag:edEl6TWmk3nw87BvzTFlmw==,type:str]
+    version: 3.13.3
