@@ -5,6 +5,7 @@ resources:
   - ../base
   - configmap.yaml
   - deployment.yaml
+  - secret.yaml
   - httproute.yaml
   - pvc.yaml
   - service.yaml

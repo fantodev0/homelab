@@ -28,6 +28,8 @@ spec:
           envFrom:
             - configMapRef:
                 name: wallos-config
+            - secretRef:
+                name: wallos-secrets
           resources:
             requests:
               cpu: 100m
