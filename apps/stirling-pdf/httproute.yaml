@@ -1,0 +1,40 @@
+apiVersion: gateway.networking.k8s.io/v1
+kind: HTTPRoute
+metadata:
+    name: stirling-pdf-route
+spec:
+    parentRefs:
+        - name: gatewayapi
+          namespace: traefik
+          sectionName: https
+    hostnames:
+        - ENC[AES256_GCM,data:PHwf9ZeoGjQJZFKDaQ==,iv:VBLNa73YAfVf45nJnx8SZkJIz8xuc60mWaPOgwO4pJk=,tag:jqCmRjNykj2lpQylIQ3qEg==,type:str]
+    rules:
+        - matches:
+            - path:
+                type: PathPrefix
+                value: /
+          filters:
+            - type: ExtensionRef
+              extensionRef:
+                group: traefik.io
+                kind: Middleware
+                name: default-headers
+          backendRefs:
+            - name: stirling-pdf
+              port: 8080
+sops:
+    age:
+        - enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSAwUzV3M2ZZcjBYcGhveHFM
+            RkF2aGEwbXpMS3dXQTBoM2FtSHlDQlFaU0h3CnNUZkVya0taNnZaYndlaWwwYjUv
+            M3U1Z0hIT0Z0a0M0azdvQ0REOVlhNDQKLS0tIFNwK0hLb3F3a3Zld09kZlMwUzdJ
+            Tyt2VnA3L1V0WkJoT3A0WGZoUXJFaTQKCI7dEXRjZdOtqwVpL3sbofU3xuCBqJ4V
+            a4azro2f9eU4vZvvspVF0A7c/gQ7vCnr7JRXYorZzqnxjJxxjulkDg==
+            -----END AGE ENCRYPTED FILE-----
+          recipient: age149cx2m4rwfw6argx9fam62vjtcjgeuepd78ej8f0mcpatdgxdqfslqu454
+    encrypted_regex: ^(hostnames)$
+    lastmodified: "2026-12-05T14:12:20Z"
+    mac: ENC[AES256_GCM,data:VxH10dvblU86vWT7KNWhYHtlmzpZRftpdoeW3bZMETlGRpjiGG5lAorO6lc0CT/QADNU7Ap5b+C3DcJN3MNHK3NXbxFiRB3XPKtkOsvPMzyC+2c2bMT7N0UfBz9HfE1pFYiEZmsLGvrbSjr4Yb8QDkD7UN5uN8NJvO901229Lu8=,iv:CBpj5NMlzGCAkKGuzevdpyvUrdrLnKG9zp0n4+TkzYQ=,tag:50qOAKrzH8l7W+MyMN4llw==,type:str]
+    version: 3.13.3
