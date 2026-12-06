@@ -1,6 +1,6 @@
 # Applications
 
-The inventory below follows the application directories enumerated by the committed `apps/kustomization.yaml`. Descriptions identify intended purpose from the workload name and manifest layout; they are not uptime or deployment claims. Each entry links to its manifest directory. The current list contains 34 application entries. `apps/netbox/` is tracked but is not currently listed by `apps/kustomization.yaml`; it is called out separately below. `apps/base/` contains shared resources rather than a listed application.
+The inventory below follows the application directories enumerated by the committed `apps/kustomization.yaml`. Descriptions identify intended purpose from the workload name and manifest layout; they are not uptime or deployment claims. Each entry links to its manifest directory. The current list contains 33 application entries. `apps/netbox/` is tracked but is not currently listed by `apps/kustomization.yaml`; it is called out separately below. `apps/base/` contains shared resources rather than a listed application.
 
 ## Home, media, and personal data
 
@@ -25,7 +25,7 @@ The inventory below follows the application directories enumerated by the commit
 | Linkwarden | Bookmark and link archiving | [`apps/linkwarden/`](../apps/linkwarden/) |
 | n8n | Workflow automation | [`apps/n8n/`](../apps/n8n/) |
 | NetBox | Network and infrastructure inventory; tracked but not currently listed in the apps composition | [`apps/netbox/`](../apps/netbox/) |
-| PDF | PDF utility service | [`apps/pdf/`](../apps/pdf/) |
+| Stirling-PDF | PDF utility service | [`apps/stirling-pdf/`](../apps/stirling-pdf/) |
 
 ## Network, security, and operations
 
@@ -33,6 +33,7 @@ The inventory below follows the application directories enumerated by the commit
 | --- | --- | --- |
 | AdGuard | DNS filtering service | [`apps/adguard/`](../apps/adguard/) |
 | AdGuard Home Sync | Synchronization helper for AdGuard instances | [`apps/adguardhome-sync/`](../apps/adguardhome-sync/) |
+| Gotify | Push notification server with Authentik OIDC single sign-on | [`apps/gotify/`](../apps/gotify/) |
 | NetAlertX | Network device discovery and alerting | [`apps/netalertx/`](../apps/netalertx/) |
 | Patchmon | Patch and update monitoring | [`apps/patchmon/`](../apps/patchmon/) |
 | Uptime Kuma | Endpoint and service monitoring | [`apps/uptime-kuma/`](../apps/uptime-kuma/) |
