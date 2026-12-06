@@ -1,0 +1,41 @@
+apiVersion: gateway.networking.k8s.io/v1
+kind: HTTPRoute
+metadata:
+    name: apprise-route
+    namespace: apprise
+spec:
+    parentRefs:
+        - name: gatewayapi
+          namespace: traefik
+          sectionName: https
+    hostnames:
+        - ENC[AES256_GCM,data:cttuPwGjz2QbOPQrYB64ubI=,iv:fyGSXSara5Ojr86R2kpVM6hxoVAeRyAbvjf9v9IiV3E=,tag:qN77Ra5NsA/fH+OqlYdJ6w==,type:str]
+    rules:
+        - matches:
+            - path:
+                type: PathPrefix
+                value: /
+          filters:
+            - type: ExtensionRef
+              extensionRef:
+                group: traefik.io
+                kind: Middleware
+                name: default-headers
+          backendRefs:
+            - name: apprise
+              port: 80
+sops:
+    age:
+        - enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSB0TXZDOXhERW13eUFKSHh4
+            M2FSQ3NnOGEyRmZrRlhZd1kzYW1sSnA4d1VjCjdMcmZDSEY0QjVYYmZTeDVUMDU2
+            eWh0S3VLVEc5OW9hVEM5cldZb2J4OG8KLS0tIFNnOXhtUDE3aTlVZ0VUb1dMWmkx
+            b3NRYlFtMVVHTnFVb1J0aUh4MjZVdXcKh1S7+Hmzi7bUHem7jP6IefZnv7+ZB4O1
+            CJF5UXPmCyVwuZxUj4qv1yZ5yhWCjesphv0TlGkd5mzkf2xuPM+WVw==
+            -----END AGE ENCRYPTED FILE-----
+          recipient: age149cx2m4rwfw6argx9fam62vjtcjgeuepd78ej8f0mcpatdgxdqfslqu454
+    encrypted_regex: ^(hostnames)$
+    lastmodified: "2026-12-05T20:29:09Z"
+    mac: ENC[AES256_GCM,data:PfUJ8G1elNsNsvBVNd4ai/s1RiRkAwGhzT2xObA0j2qnIaXe1uIEynzNhmdz/d9Bgtya/pHe5+IG/mpHInuqGugf/QU5Rmont8LgdD7tFlmzFl9ScWDMgtpjPFbw3T6wRq0MTA2NvDUtR3ocidA4+Cn6+v96mKLFdWyeZ+P9uLg=,iv:vRIEwYsK+z2zxcWIDsdpcTFKyD22saS5iv/4ygyWWgQ=,tag:thQMZFfVVV753B10AhMH8w==,type:str]
+    version: 3.13.3

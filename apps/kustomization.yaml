@@ -32,3 +32,4 @@ resources:
   - homepage
   - wallos
   - gotify
+  - apprise

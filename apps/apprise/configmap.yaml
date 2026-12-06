@@ -1,0 +1,25 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+    name: apprise-config
+    namespace: apprise
+data:
+    APPRISE_STATEFUL_MODE: ENC[AES256_GCM,data:nSSiiKoR,iv:oMZRm0VunFKXGyJU4hPto4M8dJLQEGr+c9LPSP3Fvhc=,tag:uvpNxQd6/zepgFIEOfOeHw==,type:str]
+    APPRISE_WORKER_COUNT: ENC[AES256_GCM,data:iA==,iv:lXPmutT1uKJ2+ptlKb2oYWCOydHwgE+RmNhk07qGTRI=,tag:FFuGcfJWWnmX1TJ8X1I0KA==,type:str]
+    APPRISE_DEFAULT_FORMAT: ENC[AES256_GCM,data:IYljXQ==,iv:Jp4QKnctusskNVQAryEK7K8SjSC8JmeG+noemW7Stuk=,tag:YutSekxbLwmhccmGyM3npg==,type:str]
+    TZ: ENC[AES256_GCM,data:I/BiaC9bWXNjFcFdlQ==,iv:HmPxfpBXnmKBDzu+lKHRjF8nWYJJAYU5vXENFyw9Otc=,tag:4HfbA6xp/FuQNrvN98+u1Q==,type:str]
+sops:
+    age:
+        - enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSA5SG9LQlhEUytyM002T3l4
+            ZVBPYW9uMHRmelhOa0VqRkdObmJwMEhENG5RCnJUNy84Zm0zQTFJUFhIVE5nK2RC
+            Z0R3YUQ3RXhVblZFV0xBZGlrc1oySVEKLS0tIFd4bFVEWlViNkF6Uk9IakV5ZW9R
+            VWpFdEIrcUMrR2RNOEJTeGZzR0NlK28KE7Kja6aWCUF+npfM1pPHgYKoHllWGe/0
+            f1JdoEVK9xIql8Hb6B028Iq4dwkKPxOx574Zu+PHu//bhScnAdjJ7Q==
+            -----END AGE ENCRYPTED FILE-----
+          recipient: age149cx2m4rwfw6argx9fam62vjtcjgeuepd78ej8f0mcpatdgxdqfslqu454
+    encrypted_regex: ^(data|stringData)$
+    lastmodified: "2026-12-05T20:29:09Z"
+    mac: ENC[AES256_GCM,data:K+2izJ6DJlp6L1U7U9i3y+96GXf3U1dkuG25wyPE9BTxw9oE2vfMzgFRVHug3rHEVCYSYV9l38KnUzEi72FFXb2flnqLhnD2I5LmBSpkBdAaDUKL50HA8+uk5dxlgLYm6K8Y2mnMOoUBi0tarmI+AlQEfqkk0CIS+zYPQ+A/9NY=,iv:/dzZ5h+AzSvY28PxOcOZOXV8lWjLxHLwd/Zyom8Q+pE=,tag:NeH+xJE36ZuAW8l7yf+UzQ==,type:str]
+    version: 3.13.3
