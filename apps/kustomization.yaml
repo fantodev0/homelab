@@ -33,3 +33,4 @@ resources:
   - wallos
   - gotify
   - apprise
+  - searxng

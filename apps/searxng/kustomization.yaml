@@ -1,0 +1,15 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: searxng
+resources:
+  - ../base
+  - configmap.yaml
+  - deployment.yaml
+  - httproute.yaml
+  - secret.yaml
+  - service.yaml
+
+images:
+  - name: searxng/searxng
+    newTag: "2026.12.6-410179429"
+    digest: sha256:649ac027b32c7175cd21f7dfb52d2aac208a4366d8fdb5df9861320b8c377581

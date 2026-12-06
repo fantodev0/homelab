@@ -1,0 +1,41 @@
+apiVersion: gateway.networking.k8s.io/v1
+kind: HTTPRoute
+metadata:
+    name: searxng-route
+    namespace: searxng
+spec:
+    parentRefs:
+        - name: gatewayapi
+          namespace: traefik
+          sectionName: https
+    hostnames:
+        - ENC[AES256_GCM,data:A9fVqrkXRy2piKkmD9zAkw==,iv:RvDIV4LsfvuCEf/0WBLA0eVBqcdVD8LeunUN5j2FKFc=,tag:fzONf2nLhDiXBEfNiEa2Ng==,type:str]
+    rules:
+        - matches:
+            - path:
+                type: PathPrefix
+                value: /
+          filters:
+            - type: ExtensionRef
+              extensionRef:
+                group: traefik.io
+                kind: Middleware
+                name: default-headers
+          backendRefs:
+            - name: searxng
+              port: 8080
+sops:
+    age:
+        - enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBMVXY2a09TcDZPMXYwTGpG
+            NU5JbWZFNTUrbmlZNXVsZFNJNHBIRDcxNmdBCk5Tb1AvZE9EaXY0RDB2ZDNVM1Fh
+            L0R6c29wZ2lURURncTNsRFpSYkVRSW8KLS0tIHB1alVHcmY1N0NUMm92c1R4b2pv
+            MHdzbmhGR3BtZU5iWTRLdlNhaGF6cjQK8KbD4btCZlrJSPUIosu1zSPDpkNeQZFM
+            HizzShdwat9mu/HQ291zOExZpHYpqSaOOI/k88SzPV/+YQ6+9pclHw==
+            -----END AGE ENCRYPTED FILE-----
+          recipient: age149cx2m4rwfw6argx9fam62vjtcjgeuepd78ej8f0mcpatdgxdqfslqu454
+    encrypted_regex: ^(hostnames)$
+    lastmodified: "2026-12-06T19:15:46Z"
+    mac: ENC[AES256_GCM,data:xb/BQYFngY929tsz/3mrwNqgJA7JuludzZMbLYEc4ODdTeNZdga+SYEbdAI2w+n+0UTJJgYKhznfm62LOGi4QDT0DLjFfJpJPLYavEhVwcVPg03Nymsmx5on//dpQKLx9oRVJzmGmjUjQVzkv3q51D6qmAtf4u7OrV8UJMMLfSQ=,iv:BupVV73NYtC2IXfQex9w9/NYOLyv8U/uRPXNJHmCbGY=,tag:3211CaYVSauVIYdica+Urw==,type:str]
+    version: 3.13.3
