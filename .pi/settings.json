@@ -9,12 +9,12 @@
     "planning": {
       "provider": "llama-swap",
       "model": "qwen4",
-      "thinkingLevel": "max"
+      "thinkingLevel": "xhigh"
     },
     "implementation": {
       "provider": "llama-swap",
-      "model": "qwen3.8",
-      "thinkingLevel": "max"
+      "model": "qwen4",
+      "thinkingLevel": "xhigh"
     }
   }
 }
