@@ -20,7 +20,7 @@ spec:
           image: caronc/apprise:2.2.0
           ports:
             - name: http
-              containerPort: 8081
+              containerPort: 8000
           envFrom:
             - configMapRef:
                 name: apprise-config
