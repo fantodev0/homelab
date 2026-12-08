@@ -1,3 +1,4 @@
+#FantoCorp
 services:
   # Traefik reverse proxy (automatic TLS via Let's Encrypt)
   traefik:
