@@ -1,3 +1,4 @@
+#FreeGate
 services:
   frigate:
     container_name: frigate
