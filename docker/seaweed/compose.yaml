@@ -1,7 +1,7 @@
 #FantoCorp
 services:
   master:
-    image: chrislusf/seaweedfs:4.56
+    image: chrislusf/seaweedfs:4.57
     container_name: seaweed-master
     command:
       - master
@@ -17,7 +17,7 @@ services:
         ipv4_address: 172.28.10.10
 
   volume:
-    image: chrislusf/seaweedfs:4.56
+    image: chrislusf/seaweedfs:4.57
     container_name: seaweed-volume
     command:
       - volume
@@ -37,7 +37,7 @@ services:
         ipv4_address: 172.28.10.11
 
   filer:
-    image: chrislusf/seaweedfs:4.56
+    image: chrislusf/seaweedfs:4.57
     container_name: seaweed-filer
     command:
       - filer
@@ -57,7 +57,7 @@ services:
         ipv4_address: 172.28.10.12
 
   s3:
-    image: chrislusf/seaweedfs:4.56
+    image: chrislusf/seaweedfs:4.57
     container_name: seaweed-s3
     command:
       - s3
@@ -78,7 +78,7 @@ services:
         ipv4_address: 172.28.10.13
 
   admin:
-    image: chrislusf/seaweedfs:4.56
+    image: chrislusf/seaweedfs:4.57
     container_name: seaweed-admin
     command:
       - admin
