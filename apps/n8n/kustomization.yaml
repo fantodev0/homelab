@@ -12,5 +12,5 @@ resources:
 
 images:
   - name: ghcr.io/n8n-io/n8n
-    newTag: "2.50.6"
-    digest: sha256:ef1beab04097e3200cc9a595b23ae98aa8922da6b1ee63908482eaae139ab0df
+    newTag: "3.5.4"
+    digest: sha256:711ef4abc9c40831af146ee4ee462761af299e24b204d05544f1f95acb325da2
