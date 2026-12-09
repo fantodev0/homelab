@@ -57,11 +57,11 @@ spec:
                   name: netalertx
                   key: SYNC_ENCRYPTION_KEY
 
-            - name: DISCORD_WEBHOOK_URL
+            - name: GOTIFY_URL
               valueFrom:
                 secretKeyRef:
                   name: netalertx
-                  key: DISCORD_WEBHOOK_URL
+                  key: GOTIFY_URL
 
             - name: APP_CONF_OVERRIDE
               value: >-
@@ -87,10 +87,12 @@ spec:
                   "DIGSCAN_RUN":"disabled",
                   "INTRNT_RUN":"disabled",
 
-                  "WEBHOOK_RUN":"on_notification",
-                  "WEBHOOK_URL":"$(DISCORD_WEBHOOK_URL)",
-                  "WEBHOOK_PAYLOAD":"text",
-                  "WEBHOOK_REQUEST_METHOD":"POST",
+                  "APPRISE_RUN":"on_notification",
+                  "APPRISE_HOST":"https://apprise.fanto.dev/notify",
+                  "APPRISE_TARGETTYPE":"url",
+                  "APPRISE_URL":"$(GOTIFY_URL)",
+                  "APPRISE_PAYLOAD":"text",
+
                   "NTFPRCS_INCLUDED_SECTIONS":"['new_devices']",
                   "NTFPRCS_TEXT_TEMPLATE_new_devices":"🆕 {devName} | {eveIp} | {eveMac} | {devVendor}"
 
