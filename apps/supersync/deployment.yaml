@@ -17,6 +17,29 @@ spec:
       labels:
         app: supersync
     spec:
+      initContainers:
+        - name: migrate
+          image: ghcr.io/super-productivity/supersync:v20.3.2
+          command:
+            - sh
+            - -c
+            - |
+              # Apply database migrations before the app starts.
+              # The image ships scripts/migrate-deploy.sh (a version-locked
+              # Prisma migration runner with recovery logic). Run it here so the
+              # schema exists before the app container boots.
+              exec sh /app/scripts/migrate-deploy.sh
+          envFrom:
+            - configMapRef:
+                name: supersync-config
+            - secretRef:
+                name: supersync-secrets
+          resources:
+            requests:
+              cpu: 100m
+              memory: 256Mi
+            limits:
+              memory: 768Mi
       containers:
         - name: supersync
           image: ghcr.io/super-productivity/supersync:v20.3.2
