@@ -1,0 +1,59 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: supersync
+  namespace: supersync
+  labels:
+    app: supersync
+spec:
+  replicas: 1
+  strategy:
+    type: Recreate
+  selector:
+    matchLabels:
+      app: supersync
+  template:
+    metadata:
+      labels:
+        app: supersync
+    spec:
+      containers:
+        - name: supersync
+          image: ghcr.io/super-productivity/supersync:v20.3.2
+          ports:
+            - name: http
+              containerPort: 1900
+          envFrom:
+            - configMapRef:
+                name: supersync-config
+            - secretRef:
+                name: supersync-secrets
+          volumeMounts:
+            - name: data
+              mountPath: /app/data
+          startupProbe:
+            httpGet:
+              path: /health
+              port: http
+            periodSeconds: 10
+            failureThreshold: 30
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: http
+            periodSeconds: 15
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: http
+            periodSeconds: 30
+          resources:
+            requests:
+              cpu: 100m
+              memory: 256Mi
+            limits:
+              memory: 768Mi
+      volumes:
+        - name: data
+          persistentVolumeClaim:
+            claimName: supersync-data

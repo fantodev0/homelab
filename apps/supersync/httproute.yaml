@@ -1,0 +1,41 @@
+apiVersion: gateway.networking.k8s.io/v1
+kind: HTTPRoute
+metadata:
+    name: supersync-route
+    namespace: supersync
+spec:
+    parentRefs:
+        - name: gatewayapi
+          namespace: traefik
+          sectionName: https
+    hostnames:
+        - ENC[AES256_GCM,data:WaKwuzdG3OmdZznIPbnA28muui0hnw==,iv:kGvSXPwkZpLCQp9SxjPrnUjQh5fOkm6NYp+0fukYki0=,tag:Lvtv24Mj5IKKgpvJkUsbDA==,type:str]
+    rules:
+        - matches:
+            - path:
+                type: PathPrefix
+                value: /
+          filters:
+            - type: ExtensionRef
+              extensionRef:
+                group: traefik.io
+                kind: Middleware
+                name: default-headers
+          backendRefs:
+            - name: supersync
+              port: 1900
+sops:
+    age:
+        - enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBUYmZTblUzVGZSaDBqLzY2
+            SkZDOVREMnRqVXNEY0docDd3a21ZMnB6dW5nCjFVREhzcm9Vbkh0ZDFUWUpHaDI2
+            dlZnRkJBa3dIL1E5aTZHZzZhVGZhVG8KLS0tIEFhZ0ZHQm5NM2ROcE5yVEJEQmJi
+            V0xwRmRpbHF6ZmVVN2FrVi9sS2dOcHMK90EC0IDmL3r9TiZ5MSMYWV5GwPku+37u
+            QXIHwjQLYPeXy1H0zA9A6YdEmfhWXTHZ27gHuLvGDtf3zt3rnoutUA==
+            -----END AGE ENCRYPTED FILE-----
+          recipient: age149cx2m4rwfw6argx9fam62vjtcjgeuepd78ej8f0mcpatdgxdqfslqu454
+    encrypted_regex: ^(hostnames)$
+    lastmodified: "2026-12-13T21:45:55Z"
+    mac: ENC[AES256_GCM,data:IpHfThiTVih95lRYGL8anjzLPMLm2sRvDXncvbAzIP0sMZO8FfCW3fw4DhFHgKd8RixiVZLHmBvVLxNVAH/Hlz325ykQLJ4Cy3s93njHXgQIYtYbUp3nfQ73+mhloVf6GJ//sDPEfDiiLkrGYzHm2s627TUIx8M2f/5z6g3xTRk=,iv:n8A3HzGOCHbrjL6WViiGC0P2bg6jJjLMHp7n6IVAIvg=,tag:N13mPXP5Hw6prtIl8Mn4jQ==,type:str]
+    version: 3.13.3

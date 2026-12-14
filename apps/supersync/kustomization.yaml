@@ -1,0 +1,15 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: supersync
+resources:
+  - ../base
+  - configmap.yaml
+  - deployment.yaml
+  - httproute.yaml
+  - pvc.yaml
+  - secret.yaml
+  - service.yaml
+images:
+  - name: ghcr.io/super-productivity/supersync
+    newTag: v20.3.2
+    digest: sha256:e796250860474159d816931d3b3f28791de3fe3e0bc291529f7026dd57a0d5e6

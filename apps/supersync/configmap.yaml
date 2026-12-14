@@ -1,0 +1,24 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+    name: supersync-config
+    namespace: supersync
+data:
+    PUBLIC_URL: ENC[AES256_GCM,data:7ZCMkTkYS28QyCuTblzwE5C8TDMvCG0luChAxy35,iv:p9zmLSUHafTccliPTStbQq1Dt2dM5pjJczNBAbTBd7Y=,tag:9Dyd5SeWE9M5lpqC9YaAEg==,type:str]
+    CORS_ORIGINS: ENC[AES256_GCM,data:ylOMF/9w0O1Cf6CKIybe5UAJFCQs1IrUeh+UdWcY,iv:hemPpBjlUwXRcLJ8fyMtiLl1gElf06BUeLcROtgs5Gc=,tag:Exz9Uj0qtAzScuW3aiEuqQ==,type:str]
+    SUPERSYNC_DEFAULT_STORAGE_QUOTA_BYTES: ENC[AES256_GCM,data:9CHP29Cw4F5W,iv:/PU91gK+NB5kaQAZdNAU9paxW1HhVv56/SpgMJDl0mk=,tag:w5QomlNJfEmKinQfj6mPug==,type:str]
+sops:
+    age:
+        - enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBvd1RkWEE4UXNjUmdRRzRF
+            U2s0OFI1bVhTNU9GRk8wZ2dQYS9XVGk5TGlzCld3ZFRnSkZnbndNZEZwdGQ4djdQ
+            NjJyeXFaZjkyMWlmQ2JHQjliTDV1QVEKLS0tIGZmQWtwaERhdW1wRk02amROZVlL
+            MFkrNG5va3N6SzkwR1F5Tzl0ZkRjM1EKbK2CDyTYeMeiMuR5YymcP3PzZ8jHDTDA
+            YRHdWWa3IEu2gPROdqERxggz+XvYGN1uxSyexgoz7b8GS4bYXCa31A==
+            -----END AGE ENCRYPTED FILE-----
+          recipient: age149cx2m4rwfw6argx9fam62vjtcjgeuepd78ej8f0mcpatdgxdqfslqu454
+    encrypted_regex: ^(data|stringData)$
+    lastmodified: "2026-12-13T21:45:55Z"
+    mac: ENC[AES256_GCM,data:aSV0cVjkJ45anibIDWSb7tajZJzEGAfA4BXZSav/ROwGd0kQ8DaUXgKJOu2RDc0bw680Do+8jvAAMuCdEDGLmF3XRw7uGEy1fC+59ap82U0Oppp7ZcxLhBTMb7teeaJEbUi2efaLOuf81vYjqf5HSMpzubolK7A5PkSssn91Z28=,iv:EX0jqNdUeh1gepu1OnCtdU8izwUi+XROSCFC9kqf0V0=,tag:JKRG12pXQsbig/qx9nTFKQ==,type:str]
+    version: 3.13.3
