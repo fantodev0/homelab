@@ -16,4 +16,4 @@ configMapGenerator:
 images:
   - name: ghcr.io/iptv-org/epg
     newTag: master
-    digest: sha256:bac999d7d651bd50abb1ced4829bfbdc5846018fab1b254e2ab617a8299a9ebe
+    digest: sha256:d3e33b558b29ec273db3f245ad60f163475f97d1ecc8687abd9066ce40ecd6c7

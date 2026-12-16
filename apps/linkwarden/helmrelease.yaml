@@ -27,7 +27,7 @@ spec:
   values:
     fullnameOverride: linkwarden
     image:
-      tag: v2.16.3
+      tag: v2.17.0
       pullPolicy: IfNotPresent
     linkwarden:
       replicas: 1
