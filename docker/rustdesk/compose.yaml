@@ -15,7 +15,8 @@ services:
       - hbbr
     restart: unless-stopped
     networks:
-      - services
+      services:
+        ipv4_address: 172.28.10.15
 
   hbbr:
     image: rustdesk/rustdesk-server:1.1.16
@@ -28,7 +29,8 @@ services:
       - rustdesk-data:/root
     restart: unless-stopped
     networks:
-      - services
+      services:
+        ipv4_address: 172.28.10.16
 
 networks:
   services:
