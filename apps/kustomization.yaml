@@ -24,7 +24,6 @@ resources:
   - unifi
   - adguardhome-sync
   - iptv-epg
-  - linkwarden
   - proxmox
   - ipmi
   - euro-office
