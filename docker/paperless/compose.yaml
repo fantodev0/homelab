@@ -91,7 +91,7 @@ services:
       - services
 
   gotenberg:
-    image: docker.io/gotenberg/gotenberg:9.14.0
+    image: docker.io/gotenberg/gotenberg:9.15.0
     container_name: gotenberg
     restart: unless-stopped
 
