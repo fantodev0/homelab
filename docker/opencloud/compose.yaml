@@ -89,7 +89,7 @@ services:
       - services
 
   euro-office:
-    image: ghcr.io/euro-office/documentserver:v9.3.8
+    image: ghcr.io/euro-office/documentserver:v9.3.10
     container_name: euro-office
     ports:
       - "192.168.88.210:3007:80"

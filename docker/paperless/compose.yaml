@@ -1,7 +1,7 @@
 #Homelab
 services:
   paperless:
-    image: ghcr.io/paperless-ngx/paperless-ngx:3.6.1
+    image: ghcr.io/paperless-ngx/paperless-ngx:3.6.2
     container_name: paperless
     restart: unless-stopped
     ports:
@@ -91,7 +91,7 @@ services:
       - services
 
   gotenberg:
-    image: docker.io/gotenberg/gotenberg:9.15.0
+    image: docker.io/gotenberg/gotenberg:9.16.0
     container_name: gotenberg
     restart: unless-stopped
 
