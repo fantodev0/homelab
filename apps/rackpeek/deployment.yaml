@@ -1,0 +1,64 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  name: rackpeek
+  namespace: rackpeek
+  labels:
+    app: rackpeek
+spec:
+  replicas: 1
+  strategy:
+    type: Recreate
+  selector:
+    matchLabels:
+      app: rackpeek
+  template:
+    metadata:
+      labels:
+        app: rackpeek
+    spec:
+      containers:
+        - name: rackpeek
+          image: docker.io/aptacode/rackpeek:v2.4.0
+          ports:
+            - name: http
+              containerPort: 8080
+          env:
+            - name: TZ
+              value: "Europe/Berlin"
+            - name: RPK_YAML_DIR
+              value: "/app/config"
+            - name: RPK_API_KEY
+              valueFrom:
+                secretKeyRef:
+                  name: rackpeek-secrets
+                  key: RPK_API_KEY
+          volumeMounts:
+            - name: config
+              mountPath: /app/config
+          startupProbe:
+            httpGet:
+              path: /health
+              port: http
+            periodSeconds: 10
+            failureThreshold: 18
+          readinessProbe:
+            httpGet:
+              path: /health
+              port: http
+            periodSeconds: 10
+          livenessProbe:
+            httpGet:
+              path: /health
+              port: http
+            periodSeconds: 30
+          resources:
+            requests:
+              cpu: 50m
+              memory: 64Mi
+            limits:
+              memory: 512Mi
+      volumes:
+        - name: config
+          persistentVolumeClaim:
+            claimName: rackpeek-data

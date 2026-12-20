@@ -1,0 +1,14 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+namespace: rackpeek
+resources:
+  - ../base
+  - deployment.yaml
+  - httproute.yaml
+  - pvc.yaml
+  - secret.yaml
+  - service.yaml
+images:
+  - name: docker.io/aptacode/rackpeek
+    newTag: "v2.4.0"
+    digest: sha256:644ac675ac45f2ddb2aae13f9aa9768f3a710ff6dd1bcd320816d20d784fc51b
