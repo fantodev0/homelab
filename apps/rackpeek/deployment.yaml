@@ -17,6 +17,11 @@ spec:
       labels:
         app: rackpeek
     spec:
+      securityContext:
+        runAsUser: 1654
+        runAsGroup: 1654
+        fsGroup: 0
+        fsGroupChangePolicy: "OnRootMismatch"
       containers:
         - name: rackpeek
           image: docker.io/aptacode/rackpeek:v2.4.0
