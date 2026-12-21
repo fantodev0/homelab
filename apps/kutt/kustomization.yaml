@@ -11,5 +11,5 @@ resources:
 
 images:
   - name: kutt/kutt
-    newTag: "v3.2.6"
-    digest: sha256:fa3d24a89b04e0feb542ed7d3c77993d58dbcc1406e5291a369595d543886146
+    newTag: "v3.2.7"
+    digest: sha256:d9b9df8751d65b94ec3c25b80932175e16205cc8c8c48e8ab0ecce3a0d8f4e36
