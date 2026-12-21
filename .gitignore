@@ -1,2 +1,3 @@
 *.dec.*
 apps/glance/config/glance.yaml
+.env
