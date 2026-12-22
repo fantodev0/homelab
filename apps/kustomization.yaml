@@ -35,3 +35,5 @@ resources:
   - searxng
   - supersync
   - rackpeek
+  - explo
+  - navidrome
