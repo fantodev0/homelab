@@ -38,8 +38,8 @@ services:
       - "--serverstransport.forwardingtimeouts.idleconntimeout=0s"
       - "--providers.file.filename=/etc/traefik/dynamic.yaml"
     ports:
-      - '443:443'
-      - '80:80'
+      - "443:443"
+      - "80:80"
     volumes:
       - /var/run/docker.sock:/var/run/docker.sock:ro
       - netbird_traefik_letsencrypt:/letsencrypt
@@ -79,8 +79,10 @@ services:
     container_name: netbird-server
     restart: unless-stopped
     networks: [netbird]
+    environment:
+      - NB_MCP_ENABLED=true
     ports:
-      - '3478:3478/udp'
+      - "3478:3478/udp"
     volumes:
       - netbird_data:/var/lib/netbird
       - ./config.yaml:/etc/netbird/config.yaml
@@ -116,7 +118,7 @@ services:
     image: netbirdio/reverse-proxy:0.85.2
     container_name: netbird-proxy
     ports:
-    - 51820:51820/udp
+      - 51820:51820/udp
     restart: unless-stopped
     networks: [netbird]
     depends_on:
