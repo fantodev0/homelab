@@ -30,7 +30,7 @@ spec:
             - name: SEARXNG_BIND_ADDRESS
               value: "::"
             - name: SEARXNG_LIMITER
-              value: "true"
+              value: "false"
             - name: SEARXNG_PUBLIC_INSTANCE
               value: "false"
           envFrom:
