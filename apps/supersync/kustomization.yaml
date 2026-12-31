@@ -11,5 +11,5 @@ resources:
   - service.yaml
 images:
   - name: ghcr.io/super-productivity/supersync
-    newTag: v20.4.0
-    digest: sha256:bcc90c2552a90e0fb815320f0f3ad755a7b78e083a97a9c83f430105c1ab1741
+    newTag: v21.0.0
+    digest: sha256:5e13321ea18b986d975ed1d95b374a809455bc32d48333a99a2c484869255201
