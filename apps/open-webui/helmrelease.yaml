@@ -59,6 +59,32 @@ spec:
           secretKeyRef:
             name: open-webui-secrets
             key: cors-allow-origin
+      - name: ENABLE_OAUTH
+        value: "true"
+      - name: OAUTH_CLIENT_ID
+        valueFrom:
+          secretKeyRef:
+            name: open-webui-oidc-secrets
+            key: oauth-client-id
+      - name: OAUTH_CLIENT_SECRET
+        valueFrom:
+          secretKeyRef:
+            name: open-webui-oidc-secrets
+            key: oauth-client-secret
+      - name: OPENID_PROVIDER_URL
+        valueFrom:
+          secretKeyRef:
+            name: open-webui-oidc-secrets
+            key: oidc-provider-url
+      - name: OAUTH_PROVIDER_NAME
+        value: Authentik
+      - name: OAUTH_SCOPES
+        value: "openid email profile"
+      - name: OPENID_REDIRECT_URI
+        valueFrom:
+          secretKeyRef:
+            name: open-webui-oidc-secrets
+            key: openid-redirect-uri
       - name: ENABLE_WEB_SEARCH
         value: "true"
       - name: WEB_SEARCH_ENGINE
