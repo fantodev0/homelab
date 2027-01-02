@@ -61,6 +61,10 @@ spec:
             key: cors-allow-origin
       - name: ENABLE_OAUTH
         value: "true"
+      - name: ENABLE_OAUTH_SIGNUP
+        value: "true"
+      - name: OAUTH_MERGE_ACCOUNTS_BY_EMAIL
+        value: "true"
       - name: OAUTH_CLIENT_ID
         valueFrom:
           secretKeyRef:
