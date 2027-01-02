@@ -37,7 +37,7 @@ spec:
       media:
         existingClaim: explo-music
         mountPath: /data
-        subPath: Explo
+        subPath: lucien/Explo
     resources:
       requests:
         cpu: 100m
