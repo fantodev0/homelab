@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: slskd-config
+data:
+  SLSKD_REMOTE_CONFIGURATION: "true"
+  SLSKD_NO_HTTPS: "true"
+  SLSKD_HTTP_PORT: "5030"
+  SLSKD_SLSK_LISTEN_PORT: "50300"

@@ -1,0 +1,40 @@
+apiVersion: gateway.networking.k8s.io/v1
+kind: HTTPRoute
+metadata:
+    name: slskd-route
+spec:
+    parentRefs:
+        - name: gatewayapi
+          namespace: traefik
+          sectionName: https
+    hostnames:
+        - ENC[AES256_GCM,data:aN5XR2mPuKfitP/O2+WKFjMxN9MD/GHD15xoSQ==,iv:eRXqXn3PYp9+po+yllm9fZATp5s600rO6liAaAiU8qQ=,tag:fkBnPtMrkvQ7b5YOL8f3NQ==,type:str]
+    rules:
+        - matches:
+            - path:
+                type: PathPrefix
+                value: /
+          filters:
+            - type: ExtensionRef
+              extensionRef:
+                group: traefik.io
+                kind: Middleware
+                name: default-headers
+          backendRefs:
+            - name: slskd
+              port: 5030
+sops:
+    age:
+        - enc: |
+            -----BEGIN AGE ENCRYPTED FILE-----
+            YWdlLWVuY3J5cHRpb24ub3JnL3YxCi0+IFgyNTUxOSBRMmtkSk1TbERtbUF0aDV5
+            Nk9RMDFxejlhZ1Q1NjB5MXlOSmZzYVgwVWhvCjFUdzBjNzVvNnZJVm5zNGRxMVlr
+            dXVaNmc3dC8xMmtUQWpPU2QwUkxSVmcKLS0tIGhiYmdGMWkrZkRoREZjV3U5dEUy
+            cTMxb0RWWXVyeFE2OWtIYktLRHFHTTQKSpJ0q2GgUtNop24rW3MXDhvhzWIcNzgt
+            sUlTh4N5i2SuZdfSGkZvBhrjC0xUb0U3eV7AHU5MvLaQAp583yHnrw==
+            -----END AGE ENCRYPTED FILE-----
+          recipient: age149cx2m4rwfw6argx9fam62vjtcjgeuepd78ej8f0mcpatdgxdqfslqu454
+    encrypted_regex: ^(hostnames)$
+    lastmodified: "2027-01-02T04:09:40Z"
+    mac: ENC[AES256_GCM,data:je5zRJf3KS5i1NMOXOPxCDXzoJ2ypj8GwqH+hwoeegcM0N+EMIlrFyeThCrXT7uArH6+n4yps3qxVrHbCYc/wjFyIXB919DC0cqCOR5rYaNivu/X2qIRh7fivrv6troyyzij9QbDBxAkNNSTFcQj5X6OlvoV8oQvqPbsHBIFzkk=,iv:HYXCJadAqExj7uiUGYjucDcY66zp+r3N0pqhiKnKayQ=,tag:8N8hhMi6moF+gvsfH/xT+Q==,type:str]
+    version: 3.13.3
